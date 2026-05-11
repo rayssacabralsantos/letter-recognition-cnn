@@ -1,0 +1,30 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "Treinar Modelo",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--modo", "treinar"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Prever (inputs aleatórios)",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--modo", "prever"],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Pipeline Completo",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/main.py",
+            "args": ["--modo", "completo"],
+            "console": "integratedTerminal"
+        }
+    ]
+}
